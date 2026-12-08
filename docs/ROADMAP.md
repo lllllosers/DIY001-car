@@ -32,7 +32,69 @@ flowchart TD
     V -. 可延后 .-> W
 ```
 
-## 2. UML 施工时序（Mermaid Sequence）
+## 2. 并行施工泳道图
+
+按工作方向分泳道，从左向右推进。02 和 03 同属硬件组，04 为软件组；LinkPad 是独立项目。实线表示主要推进关系，虚线表示跨组交接或可选工作。不以所有物料到齐、所有接口冻结作为软件开工条件。
+
+```mermaid
+flowchart LR
+    subgraph P["负责人 · 共同基础"]
+        direction LR
+        P1["目标与核心选型已定"] --> P2["采购与到货"]
+    end
+    subgraph M["硬件组 · 02 机械"]
+        direction LR
+        M1["零件建模"] --> M2["整车布局"] --> M3["实测修图<br/>选择万向轮"] --> M4["底板加工与装配"]
+    end
+    subgraph E["硬件组 · 03 电气"]
+        direction LR
+        E1["供电与 GPIO 初稿"] --> E2["共同确认接口"] --> E3["接线图与保护设计"] --> E4["台架检查与实际接线"]
+    end
+    subgraph S["软件组 · 04 固件与 Web"]
+        direction LR
+        S1["工程初始化"] --> S2["网页遥控与模拟运动<br/>停车逻辑"] --> S3["真实驱动与编码器"] --> S4["可烧录联调固件"]
+    end
+    subgraph L["独立项目 · LinkPad"]
+        direction LR
+        L1["手柄方案与制作"] --> L2["独立通信调试"] --> L3["手柄接入联调"]
+    end
+    subgraph J["两组共同 · 05 整车联调"]
+        direction LR
+        J1["通电检查与悬空试车"] --> J2["低速手机首跑"] --> J3["闭环与定距定角"] --> J4["成品及资料归档"]
+        J2 -.-> J5["可选：前向测距"]
+    end
+    P1 --> M1
+    P1 --> E1
+    P1 --> S1
+    P1 --> L1
+    P2 --> M3
+    P2 --> E4
+    M2 -. 安装与走线协商 .-> E3
+    E2 -. GPIO 与电平 .-> S3
+    S2 -. 软件复核 .-> E2
+    S2 -. 共用控制接口 .-> L2
+    M4 --> J1
+    M4 -. 实际轮径与轮距 .-> S4
+    E4 --> J1
+    S4 --> J1
+    J2 --> L3
+    classDef base fill:#e8edf4,stroke:#64748b,color:#172033
+    classDef mech fill:#e5effb,stroke:#4f81b5,color:#172033
+    classDef elec fill:#fff1dc,stroke:#b88742,color:#35260e
+    classDef soft fill:#e3f3e9,stroke:#438665,color:#173b28
+    classDef link fill:#f0e8fa,stroke:#9876b5,color:#39244c
+    classDef joint fill:#e5eff0,stroke:#527c80,color:#17363a
+    class P1,P2 base
+    class M1,M2,M3,M4 mech
+    class E1,E2,E3,E4 elec
+    class S1,S2,S3,S4 soft
+    class L1,L2,L3 link
+    class J1,J2,J3,J4,J5 joint
+```
+
+阅读重点：机械、电气和软件可同时开始；GPIO 与电平确认后再接入真实驱动，装配、接线和联调固件就绪后再共同试车。悬空检查通过才低速落地。LinkPad 与测距均不阻塞手机首跑或核心作品归档。具体任务状态仍只维护 [TODO](TODO.md)，不在图中重复记录。
+
+## 3. UML 施工时序（Mermaid Sequence）
 
 ```mermaid
 sequenceDiagram
@@ -98,7 +160,7 @@ sequenceDiagram
 
 说明：图中归档后列出的两个可选分支并不要求等待归档；首跑后即可按自身条件与核心运动并行。更具体的遥控运行时序见 [接口约定](INTERFACE.md)。
 
-## 3. 各组推进顺序
+## 4. 各组推进顺序
 
 | 节点 | 02 机械 | 03 电气 | 04 软件 | 共同成果 |
 | --- | --- | --- | --- | --- |
@@ -109,7 +171,7 @@ sequenceDiagram
 | E 完善 | 轮径轮距与载物 | 排查干扰及按需测距 | PID、定距定角 | R00 跑得更准 |
 | F 归档 | 最终图纸 | 最终接线与 BOM | 源码及说明 | 可复用的作品资料 |
 
-## 4. 三个简单的联调检查点
+## 5. 三个简单的联调检查点
 
 - 接口确认：电气和软件共同确认 GPIO、信号方向、电平及上电状态；不阻塞模拟软件开发。
 - 首跑：电池及结构固定、极性/短路保护/稳压检查通过，悬空时停止、松手、断线和重启行为正常，才低速落地。
@@ -117,7 +179,7 @@ sequenceDiagram
 
 LinkPad、测距可按各自进度开展，首跑及核心运动不被它们阻塞。
 
-## 5. ChatGPT 对话入口
+## 6. ChatGPT 对话入口
 
 | 对话 | 首次任务 |
 | --- | --- |
