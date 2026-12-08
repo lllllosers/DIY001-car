@@ -85,3 +85,54 @@
 | 变更同步 | 各相关成员 | 持续 |
 
 修改共同接口时在此更新值及状态；使用 Git 提交历史记录版本，不额外创建大量接口版本文件。
+
+## 7. 遥控与运动运行时序（设计示意）
+
+```mermaid
+sequenceDiagram
+    participant P as 手机网页
+    participant L as LinkPad
+    participant R as Rover 通信
+    participant S as 控制权与安全监督
+    participant C as 运动控制
+    participant M as 双轮驱动
+    participant E as 编码器
+    alt 手机控制
+        P->>R: 申请控制权并使能
+    else 手柄控制
+        L->>R: 申请控制权并使能
+    end
+    R->>S: 检查来源与控制状态
+    S-->>R: 授权或拒绝
+    par 无线指令处理
+        loop 遥控期间
+            alt 手机持有控制权
+                P->>R: 运动指令和序号
+            else 手柄持有控制权
+                L->>R: 运动指令和序号
+            end
+            R->>S: 检查来源、时效、范围
+            alt 指令有效
+                S->>C: 更新目标
+                S-->>R: 确认与状态
+            else 指令无效
+                S-->>R: 拒绝，不更新目标
+            end
+        end
+    and 本机独立控制循环
+        loop 固定控制周期
+            E-->>C: 轮速与计数
+            alt 停止、失联或故障
+                S->>C: 清除目标、取消使能
+                C->>M: 执行停车策略
+            else 已使能且状态正常
+                C->>M: 输出限幅后的控制量
+            else 未使能
+                C->>M: 保持停止
+            end
+        end
+    end
+    Note over S,C: 重连或控制源切换后须重新使能
+```
+
+该图用于说明职责和数据流，不是已冻结的报文或具体线程架构。安全监督与运动控制不能等待浏览器或无线报文；定距/定角完成时自动停止并反馈结果。
