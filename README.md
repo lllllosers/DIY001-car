@@ -2,7 +2,7 @@
 
 DIY001-car 是 Rover 系列第一件作品 R00 的共享工程仓库。目标是做出一辆能用手机遥控、能稳定行驶，并能逐步实现指定距离和转角的室内小车。优先制作可玩的实物，再逐步完善；不追求商业化。
 
-**当前阶段（2026-12-09）：机械第一版 CAD 与电气 Rev C 设计图纸已入库；进入 M04/E05 跨组协调，软件组接口复核及实物验证仍待开展。** 不代表已采购、已到货或已完成整车。
+**当前阶段（2026-12-09）：机械第一版 CAD、Rev C 电气图及 WR-001 Rev A 布线规划已形成到货前设计基线；负责人认可布局，硬件设计暂停，转交 04 软件组推进。GPIO 共同确认及实物验证仍待开展。** 不代表已采购、已到货或已完成整车。
 
 ## 从哪里开始
 
@@ -27,4 +27,4 @@ DIY001-car 是 Rover 系列第一件作品 R00 的共享工程仓库。目标是
 
 以首页链接的五份正式文档为唯一规划入口。任务进度只更新 TODO；分工和开发方式更新 COLLABORATION；软硬件共同约定更新 INTERFACE；施工路线及图更新 ROADMAP；目标或选型变化更新 GOALS。直接修改原文件，不额外复制版本文件。Mermaid 图与正文一起维护，不重复保存同一流程的截图或 PNG；历史版本通过 Git 提交记录查看。
 
-机械工程已建立：[模型与机械说明](hardware/mechanical/README.md)。电气工程已建立：[电气说明与正式图纸](hardware/electrical/README.md)（[原理图预览](hardware/electrical/eda/R00-EL-001.png)、[全导线接线图预览](hardware/electrical/eda/R00-EL-002.png)）。固件工程按协作指南增建，不预建空目录。
+机械工程已建立：[模型与机械说明](hardware/mechanical/README.md)。电气工程已建立：[电气说明与正式图纸](hardware/electrical/README.md)（[原理图预览](hardware/electrical/eda/R00-EL-001.png)、[全导线接线图预览](hardware/electrical/eda/R00-EL-002.png)、[实物布线规划图](hardware/electrical/drawings/R00-WR-001.svg)）。固件工程按协作指南增建，不预建空目录。

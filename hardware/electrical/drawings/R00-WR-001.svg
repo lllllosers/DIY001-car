@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1120" viewBox="0 0 1640 1120">
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#b8c2cc" stroke-width="2"/></pattern><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#253951"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="20" y="20" width="1600" height="1080" rx="0" fill="none" stroke="#273b52" stroke-width="1.5"/>
+<text x="44" y="64" font-family="Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700" fill="#23364b" text-anchor="start">ROVER R00  |  实物布线规划图</text>
+<text x="46" y="95" font-family="Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" fill="#58697b" text-anchor="start">R00-WR-001  ·  REV A  ·  到货前设计 / 非加工图  ·  2026-12-09</text>
+<polyline points="44.00,112.00 1596.00,112.00" fill="none" stroke="#a3b0bf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="143" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#23364b" text-anchor="start">A  底板上表面 · 线束通道规划</text>
+<text x="1020" y="143" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#23364b" text-anchor="start">B  底板下表面 · 电机出线</text>
+<rect x="504.425" y="724.275" width="250.75000000000003" height="79.65" rx="9" fill="#e1e6eb" stroke="#647487" stroke-width="1.4"/>
+<polyline points="523.60,796.55 523.60,731.65" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550.15,796.55 550.15,731.65" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="576.70,796.55 576.70,731.65" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="603.25,796.55 603.25,731.65" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="629.80,796.55 629.80,731.65" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="656.35,796.55 656.35,731.65" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="682.90,796.55 682.90,731.65" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="709.45,796.55 709.45,731.65" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="736.00,796.55 736.00,731.65" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="504.425" y="146.075" width="250.75000000000003" height="79.65" rx="9" fill="#e1e6eb" stroke="#647487" stroke-width="1.4"/>
+<polyline points="523.60,218.35 523.60,153.45" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550.15,218.35 550.15,153.45" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="576.70,218.35 576.70,153.45" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="603.25,218.35 603.25,153.45" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="629.80,218.35 629.80,153.45" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="656.35,218.35 656.35,153.45" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="682.90,218.35 682.90,153.45" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="709.45,218.35 709.45,153.45" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="736.00,218.35 736.00,153.45" fill="none" stroke="#a0aab6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="131.25" y="239.0" width="737.5" height="472.0" rx="30" fill="#f5f7f9" stroke="#536679" stroke-width="2"/>
+<rect x="169.59999999999997" y="575.3" width="168.15" height="109.15" rx="5" fill="url(#hatch)" stroke="#8b9bab" stroke-width="1.4" stroke-dasharray="6 5"/>
+<rect x="827.45" y="433.7" width="91.45" height="82.60000000000001" rx="4" fill="url(#hatch)" stroke="#8b9bab" stroke-width="1.2" stroke-dasharray="5 4"/>
+<polyline points="358.40,498.60 323.00,498.60 323.00,534.00 269.90,534.00 269.90,575.30" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="358.40,498.60 323.00,498.60 323.00,534.00 269.90,534.00 269.90,575.30" fill="none" stroke="#b72e3b" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="269.90,575.30 269.90,702.15 544.25,702.15 544.25,696.25" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="269.90,575.30 269.90,702.15 544.25,702.15 544.25,696.25" fill="none" stroke="#b72e3b" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="544.25,652.00 544.25,631.35 500.00,631.35" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="544.25,652.00 544.25,631.35 500.00,631.35" fill="none" stroke="#b72e3b" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="358.40,516.30 337.75,516.30 337.75,613.65 352.50,613.65" fill="none" stroke="#fff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="358.40,516.30 337.75,516.30 337.75,613.65 352.50,613.65" fill="none" stroke="#b72e3b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="352.50,631.35 305.30,631.35 305.30,259.65 641.60,259.65 641.60,271.45" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="352.50,631.35 305.30,631.35 305.30,259.65 641.60,259.65 641.60,271.45" fill="none" stroke="#b72e3b" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="352.50,631.35 311.20,631.35 311.20,309.80 340.70,309.80" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="352.50,631.35 311.20,631.35 311.20,309.80 340.70,309.80" fill="none" stroke="#b72e3b" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="500.00,631.35 588.50,631.35 606.20,631.35" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="500.00,631.35 588.50,631.35 606.20,631.35" fill="none" stroke="#b72e3b" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="405.60,339.30 405.60,359.95 328.90,359.95 328.90,563.50 228.60,563.50 228.60,575.30" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="405.60,339.30 405.60,359.95 328.90,359.95 328.90,563.50 228.60,563.50 228.60,575.30" fill="none" stroke="#b66b1e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="337.75,604.80 337.75,566.45 570.80,566.45 570.80,551.70 594.40,551.70" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="337.75,604.80 337.75,566.45 570.80,566.45 570.80,551.70 594.40,551.70" fill="none" stroke="#b66b1e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="337.75,604.80 337.75,569.40 570.80,569.40 570.80,339.30" fill="none" stroke="#fff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="337.75,604.80 337.75,569.40 570.80,569.40 570.80,339.30" fill="none" stroke="#b66b1e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<polyline points="677.00,371.75 677.00,348.15 677.00,333.40" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="677.00,371.75 677.00,348.15 677.00,333.40" fill="none" stroke="#245fa5" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="677.00,578.25 677.00,601.85 677.00,616.60" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="677.00,578.25 677.00,601.85 677.00,616.60" fill="none" stroke="#245fa5" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="594.40,410.10 579.65,410.10 579.65,348.15 535.40,348.15 535.40,339.30" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="594.40,410.10 579.65,410.10 579.65,348.15 535.40,348.15 535.40,339.30" fill="none" stroke="#245fa5" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="721.25,336.35 688.80,336.35 688.80,306.85 679.95,306.85" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="721.25,336.35 688.80,336.35 688.80,306.85 679.95,306.85" fill="none" stroke="#7553a2" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="721.25,613.65 688.80,613.65 688.80,643.15 679.95,643.15" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="721.25,613.65 688.80,613.65 688.80,643.15 679.95,643.15" fill="none" stroke="#7553a2" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="721.25,336.35 721.25,357.00 567.85,357.00 567.85,339.30" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="721.25,336.35 721.25,357.00 567.85,357.00 567.85,339.30" fill="none" stroke="#168071" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="721.25,613.65 721.25,593.00 582.60,593.00 582.60,359.95 553.10,359.95 553.10,339.30" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="721.25,613.65 721.25,593.00 582.60,593.00 582.60,359.95 553.10,359.95 553.10,339.30" fill="none" stroke="#168071" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="827.45,528.10 848.10,528.10 848.10,504.50 868.75,504.50" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="827.45,528.10 848.10,528.10 848.10,504.50 868.75,504.50" fill="none" stroke="#245fa5" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="358.4" y="393.875" width="200.60000000000002" height="162.25" rx="4" fill="#d9e6f1" stroke="#587a97" stroke-width="1.6"/>
+<text x="458.7" y="454.35" font-family="Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" fill="#23364b" text-anchor="middle">BT1 电池</text>
+<text x="458.7" y="483.85" font-family="Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" fill="#23364b" text-anchor="middle">68×55 mm</text>
+<text x="458.7" y="516.3" font-family="Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" fill="#23364b" text-anchor="middle">可拆卸 / 固定带</text>
+<rect x="594.4" y="371.75" width="233.05" height="206.5" rx="4" fill="#dcece4" stroke="#668976" stroke-width="1.6"/>
+<rect x="618.0" y="433.7" width="185.85000000000002" height="82.60000000000001" rx="3" fill="#b6cfc1" stroke="#668976" stroke-width="1"/>
+<text x="709.45" y="460.25" font-family="Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" fill="#23364b" text-anchor="middle">U4 ESP32-S3</text>
+<text x="709.45" y="489.75" font-family="Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" fill="#23364b" text-anchor="middle">扩展板 79×70</text>
+<text x="709.45" y="545.8" font-family="Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" fill="#23364b" text-anchor="middle">USB 朝前（待实物）</text>
+<rect x="606.2" y="271.745" width="72.86500000000001" height="61.65500000000002" rx="3" fill="#f1d7d2" stroke="#a86458" stroke-width="1.4"/>
+<text x="642.6325" y="306.99749999999995" font-family="Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" fill="#23364b" text-anchor="middle">U2 左驱动</text>
+<rect x="606.2" y="616.6" width="72.86500000000001" height="61.65500000000002" rx="3" fill="#f1d7d2" stroke="#a86458" stroke-width="1.4"/>
+<text x="642.6325" y="651.8525" font-family="Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" fill="#23364b" text-anchor="middle">U3 右驱动</text>
+<rect x="340.7" y="277.35" width="128.32500000000002" height="61.95" rx="3" fill="#d9e6f1" stroke="#587a97" stroke-width="1.4"/>
+<text x="404.8625" y="300.95" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#23364b" text-anchor="middle">U1 LM2596</text>
+<text x="404.8625" y="321.6" font-family="Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="#23364b" text-anchor="middle">调压 / 接线</text>
+<rect x="491.15" y="289.15" width="91.45" height="50.150000000000006" rx="3" fill="#e6dff0" stroke="#826c9e" stroke-width="1.4"/>
+<text x="536.875" y="315.7" font-family="Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" fill="#23364b" text-anchor="middle">U5 MCU-245</text>
+<rect x="352.5" y="601.85" width="147.5" height="64.9" rx="3" fill="#faedc4" stroke="#aa8f41" stroke-width="1.4"/>
+<text x="426.25" y="625.45" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#23364b" text-anchor="middle">J1/J2 候选区</text>
+<text x="426.25" y="649.05" font-family="Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="#23364b" text-anchor="middle">动力配电</text>
+<rect x="514.75" y="652.0" width="59.0" height="44.25" rx="3" fill="#faedc4" stroke="#aa8f41" stroke-width="1.4"/>
+<text x="544.25" y="678.55" font-family="Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" fill="#23364b" text-anchor="middle">SW1</text>
+<rect x="868.75" y="438.125" width="14.75" height="73.75" rx="2" fill="#d9e7e7" stroke="#478a85" stroke-width="1.4"/>
+<text x="255.14999999999998" y="610.7" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#23364b" text-anchor="middle">J3/J4</text>
+<text x="255.14999999999998" y="637.25" font-family="Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" fill="#23364b" text-anchor="middle">5V / 控制地</text>
+<text x="255.14999999999998" y="660.85" font-family="Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="#23364b" text-anchor="middle">扩展候选区</text>
+<rect x="243.34999999999997" y="519.25" width="53.1" height="29.5" rx="3" fill="#fff4df" stroke="#b66b1e" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="269.9" y="539.9" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#23364b" text-anchor="middle">F1</text>
+<circle cx="721.25" cy="336.35" r="9" fill="#fff" stroke="#7553a2" stroke-width="2"/>
+<circle cx="721.25" cy="336.35" r="3" fill="#7553a2" stroke="#7553a2" stroke-width="1"/>
+<text x="733.25" y="329.35" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#7553a2" text-anchor="start">P-L</text>
+<circle cx="721.25" cy="613.65" r="9" fill="#fff" stroke="#7553a2" stroke-width="2"/>
+<circle cx="721.25" cy="613.65" r="3" fill="#7553a2" stroke="#7553a2" stroke-width="1"/>
+<text x="733.25" y="606.65" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#7553a2" text-anchor="start">P-R</text>
+<text x="169.59999999999997" y="259.65" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#667689" text-anchor="middle">后部载物区</text>
+<text x="169.59999999999997" y="283.25" font-family="Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" fill="#667689" text-anchor="middle">保留</text>
+<text x="83" y="475" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#23364b" text-anchor="start">车尾</text>
+<text x="916" y="475" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#23364b" text-anchor="start">车头</text>
+<polyline points="865.00,202.00 915.00,202.00" fill="none" stroke="#253951" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="867" y="192" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#23364b" text-anchor="start">+X 前</text>
+<text x="132" y="229" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#23364b" text-anchor="start">+Y 左 ↑</text>
+<text x="132" y="727" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#23364b" text-anchor="start">−Y 右 ↓</text>
+<polyline points="883.50,439.60 940.00,439.60 940.00,325.00" fill="none" stroke="#778899" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="950" y="315" font-family="Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" fill="#23364b" text-anchor="start">U6</text>
+<text x="950" y="331" font-family="Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="#23364b" text-anchor="start">测距</text>
+<polyline points="55.00,847.00 91.00,847.00" fill="none" stroke="#b72e3b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="852" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#23364b" text-anchor="start">BAT 动力线束（含回路）</text>
+<polyline points="355.00,847.00 391.00,847.00" fill="none" stroke="#b66b1e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="852" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#23364b" text-anchor="start">5V / 控制地线束</text>
+<polyline points="655.00,847.00 691.00,847.00" fill="none" stroke="#245fa5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="852" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#23364b" text-anchor="start">PWM / I²C / 转换后信号</text>
+<polyline points="55.00,878.00 91.00,878.00" fill="none" stroke="#168071" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="883" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#23364b" text-anchor="start">编码器 A/B 及低压线束</text>
+<polyline points="355.00,878.00 391.00,878.00" fill="none" stroke="#7553a2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="883" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#23364b" text-anchor="start">电机 OUT1/OUT2 双线</text>
+<text x="55" y="917" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#52657b" text-anchor="start">P-L / P-R：仅表示候选过板区域，不是孔位。线束线色为分类，不代替 EL-002 原厂线色。</text>
+<rect x="1008" y="158" width="582" height="478" rx="8" fill="#fbfcfd" stroke="#c9d2dc" stroke-width="1"/>
+<rect x="1309.67" y="175.53" width="151.3" height="48.06" rx="7" fill="#dfe5ea" stroke="#748294" stroke-width="1.4"/>
+<rect x="1309.67" y="524.41" width="151.3" height="48.06" rx="7" fill="#dfe5ea" stroke="#748294" stroke-width="1.4"/>
+<rect x="1084.5" y="231.6" width="445.0" height="284.8" rx="18" fill="#f0f3f6" stroke="#536679" stroke-width="1.6"/>
+<rect x="1091.62" y="311.7" width="90.78" height="124.60000000000001" rx="3" fill="#d5dde5" stroke="#7c8999" stroke-width="1.4"/>
+<rect x="1072.04" y="354.42" width="87.22" height="39.160000000000004" rx="4" fill="#a6b0bb" stroke="#7c8999" stroke-width="1"/>
+<rect x="1349.72" y="244.06" width="71.2" height="103.24" rx="5" fill="#d2dce5" stroke="#6d8195" stroke-width="1.4"/>
+<circle cx="1377.74" cy="347.3" r="6" fill="#fff" stroke="#647487" stroke-width="1.3"/>
+<polyline points="1385.32,347.30 1440.50,347.30 1440.50,290.34" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1385.32,347.30 1440.50,347.30 1440.50,290.34" fill="none" stroke="#7553a2" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1390.66,347.30 1447.62,347.30 1447.62,290.34" fill="none" stroke="#168071" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<circle cx="1440.5" cy="290.34000000000003" r="7" fill="#fff" stroke="#7553a2" stroke-width="2"/>
+<text x="1452.5" y="294.34000000000003" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#7553a2" text-anchor="start">P-R</text>
+<text x="1385.32" y="286.78" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#23364b" text-anchor="middle">右电机</text>
+<rect x="1349.72" y="400.7" width="71.2" height="103.24" rx="5" fill="#d2dce5" stroke="#6d8195" stroke-width="1.4"/>
+<circle cx="1377.74" cy="400.7" r="6" fill="#fff" stroke="#647487" stroke-width="1.3"/>
+<polyline points="1385.32,400.70 1440.50,400.70 1440.50,457.66" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1385.32,400.70 1440.50,400.70 1440.50,457.66" fill="none" stroke="#7553a2" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1390.66,400.70 1447.62,400.70 1447.62,457.66" fill="none" stroke="#168071" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<circle cx="1440.5" cy="457.65999999999997" r="7" fill="#fff" stroke="#7553a2" stroke-width="2"/>
+<text x="1452.5" y="461.65999999999997" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#7553a2" text-anchor="start">P-L</text>
+<text x="1385.32" y="461.22" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#23364b" text-anchor="middle">左电机</text>
+<text x="1024" y="183" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#52657b" text-anchor="start">底视：上为车右，下为车左。</text>
+<text x="1024" y="606" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#23364b" text-anchor="start">尾部连接器朝内；线束先沿电机尾部向前，避开电机壳及支架。</text>
+<text x="1024" y="624" font-family="Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" fill="#52657b" text-anchor="start">实际出线和孔位由试摆决定，无法安全穿板时可先沿安全板边绕行。</text>
+<rect x="1008" y="653" width="582" height="270" rx="8" fill="#fff" stroke="#c9d2dc" stroke-width="1"/>
+<text x="1026" y="683" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" fill="#23364b" text-anchor="start">C  装配 / 跨组确认重点</text>
+<text x="1026" y="710" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#245fa5" text-anchor="start">01</text>
+<text x="1060" y="710" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#23364b" text-anchor="start">四组配电：J1/J2 动力，J3/J4 控制；现有 50×22 mm</text>
+<text x="1060" y="727" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#23364b" text-anchor="start">占位不足以认定能装下。</text>
+<text x="1026" y="750" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#245fa5" text-anchor="start">02</text>
+<text x="1060" y="750" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#23364b" text-anchor="start">F1 暂缓采购，保留电池正极附近空间；具体位置随 DC 插头出线调整。</text>
+<text x="1026" y="790" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#245fa5" text-anchor="start">03</text>
+<text x="1060" y="790" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#23364b" text-anchor="start">P-L/R 避开下方电机、固定螺栓；孔边护套、扎带与应力释放按实物定。</text>
+<text x="1026" y="830" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#245fa5" text-anchor="start">04</text>
+<text x="1060" y="830" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#23364b" text-anchor="start">测距与 USB 均在车头中部，先核对插头操作空间；必要时横移或错层。</text>
+<text x="1026" y="870" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#245fa5" text-anchor="start">05</text>
+<text x="1060" y="870" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#23364b" text-anchor="start">不要将线束压在电池、天线或轮胎旁；保留后脚轮全回转及载物空间。</text>
+<polyline points="44.00,948.00 1596.00,948.00" fill="none" stroke="#a3b0bf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="47" y="979" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" fill="#23364b" text-anchor="start">设计边界</text>
+<text x="47" y="1005" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" fill="#23364b" text-anchor="start">依据：FreeCAD 三视图、250×160 mm CAD 底板、Rev C 电气图及既有 M04/E05 接口约定。图中配电扩展区、过板区与线束路径均为候选。</text>
+<text x="47" y="1030" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" fill="#23364b" text-anchor="start">本图表达空间走向，不表达全部导线逐根连接；电气端口以 EL-001 / EL-002 为准。未完成试摆、碰撞检查、重心或带电验证。</text>
+<text x="47" y="1055" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" fill="#8b3f31" text-anchor="start">正式动力通电前落实线路保护；孔位、线长和固定方式在 M05/M06 实物核对后确定。</text>
+<text x="1594" y="1081" font-family="Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#52657b" text-anchor="end">R00-WR-001  |  REV A  |  1 / 1</text>
+</svg>
