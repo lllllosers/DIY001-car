@@ -1,0 +1,8 @@
+# FreeCAD 自动备份及临时文件
+*.FCStd[0-9]*
+*.FCStd.*
+*.FCBak
+*.fcstd[0-9]*
+*.fcstd.*
+*.fcbak
+~$*
